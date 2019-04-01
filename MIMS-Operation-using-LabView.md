@@ -15,7 +15,7 @@
 * Wait for the pressure to stabilize somewhere between 1*10^-6 and 4.99*10^-6 Torr. It may take several minutes. (If it is higher than this then connecting the instrument may damage the membrane.)
 * Turn RC Interface rocker on--the status light will be red at first but then should turn off. You will hear a beep about the time that it goes off as well. Once the red status light is off then you can proceed to the next step.
 
-**Identifying Peaks:**
+**Identifying Peaks (or reestablishing connection with MIMS if you did a force shut down)--3 steps:**
 * **These steps should be done monthly or if you do a force stop of the LabView software that leaves the com port open--you will know this because the RC interface lights won’t turn off**
 * **These steps will establish a connection with the MIMS, do a broad scan that you can identify the center peak for gases of interest and the RC interface lights will turn off when you shut down MasSoft 7:**
 
