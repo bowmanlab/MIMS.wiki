@@ -83,7 +83,7 @@
      * Mode = RGA
      * Detector = Faraday
      * Make sure Start scanning is NOT selected
-     * Start mass = 20
+     * Start mass = 20 (make this less if you are trying to get H2O (~18))
      * Stop mass = 50 (you are trying to get N2 (~28), O2 (~32), and Ar (~40))
      * Samples per amu = pick something that has pretty high resolution but goes fairly fast (~50 amu)
      * Click OK
@@ -100,13 +100,15 @@
 ***
 
 **Click RunMIMSLibrary (this will open LabView):**
-* BEFORE STARTING A RUN MAKE SURE THAT YOU RENAME THE PREVIOUS FILE FROM THAT DAY FROM DATE to DATEa
-* Click on “MIMS-2019_Bowman_broadscan_.vi”
-* Make sure toggle switch is switch to "On"
+* Click on “MIMS-2019_Bowman_O2_Ar_DMS.vi”
+* Make sure toggle switch is switched to "On"
+* If you need to change the peaks for H2O, N2, etc, then do so now.
 * Click on "Run" arrow in the upper left corner (RC lights will turn on and data will start to be recorded).
 * Watch plots to make sure data is being recorded.
-* When calibrating you can write a note in the comments section to denote when 100% or 0% saturation starts.
+* When calibrating you can write a note in the comments section to denote, for example, when 100% or 0% saturation starts.
 * When finishing a run toggle the switch to "Off", do NOT force stop by pressing the Stop hexagon on the upper left-hand corner--comm port will get stuck open and you will have to go through Steps 1-3 to reestablish a connection and shut down the MIMs.
+* (The only time that you should force shut down is if the code hits some sort of error and the toggle switch does not work because the code is literally stuck.)
 * When the run is done the RC lights will switch off (they will not switch off if you do a force stop).
+
 
 
