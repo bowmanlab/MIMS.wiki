@@ -104,7 +104,7 @@
 * Make sure toggle switch is switched to "On"
 * If you need to change the peaks for H2O, N2, etc, then do so now.
 * Click on "Run" arrow in the upper left corner (RC lights will turn on and data will start to be recorded).
-* Watch plots to make sure data is being recorded.
+* Watch plots to make sure data is being recorded (it should be recorded in C:\Users\bowman-lab\Desktop\MIMS_Data).
 * When calibrating you can write a note in the comments section to denote, for example, when 100% or 0% saturation starts.
 * When finishing a run toggle the switch to "Off", do NOT force stop by pressing the Stop hexagon on the upper left-hand corner--comm port will get stuck open and you will have to go through Steps 1-3 to reestablish a connection and shut down the MIMs.
 * (The only time that you should force shut down is if the code hits some sort of error and the toggle switch does not work because the code is literally stuck.)
