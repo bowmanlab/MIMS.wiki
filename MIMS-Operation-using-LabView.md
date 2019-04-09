@@ -115,6 +115,7 @@
 **Stopping Run and Turning Off**
 * Gently stopping run by toggling switch to “Shutdown” in LabView
 * Hit “Standby” button on MIMS
+
 **If Leaving Off For An Extended Period of Time**
 * Rotate green valve so it is shut (to the right)
 * Turn RC rocker switch to “Off”
