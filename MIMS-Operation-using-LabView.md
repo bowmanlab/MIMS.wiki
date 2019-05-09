@@ -119,6 +119,7 @@
 **Stopping Run and Turning Off**
 * Gently stop run by toggling switch to “Shutdown” in LabView
 * Hit “Standby” button on MIMS
+![](https://github.com/bowmanlab/MIMS/blob/master/MIMS_Pictures/InkedIMG_5980_Standby.jpg)
 
 **If Leaving Off For An Extended Period of Time**
 * Rotate green valve so it is shut (to the right)
