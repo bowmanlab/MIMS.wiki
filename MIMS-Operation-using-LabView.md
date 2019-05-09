@@ -12,7 +12,7 @@
 * The pressure may modulate a little but the “Inlet Pre Vac” button should turn off and the “Sample Mode” button (white) should light up--this means that the solenoid valve is open.
 * If the “Sample Mode” button does not light up then check the connection of the vacuum to the display--unplug and replug the gray USB cord hooked into the bottom of the corrugated box (3 inches by 3 inches by 1 inch) that says, among other things, Edward upside-down. This is near the silver cylindrical manifold. The cord runs under the metal housing and you have to reach behind and under that to unplug and replug it in.
 * When pressure indicator reads <9x10^-5 Torr, slowly open green, round, manual isolation valve near the membrane (rotate to the left until loose). The system may switch back to “Standby” mode. Just wait until the pressure stabilizes again and then hit “inlet Pre-Vac” again.
-* Wait for the pressure to stabilize somewhere between 1*10^-6 and 4.99*10^-6 Torr. It may take several minutes. (If it is higher than this then connecting the instrument may damage the membrane.)
+* Wait for the pressure to stabilize somewhere between 1x10^-6 and 4.99x10^-6 Torr. It may take several minutes. (If it is higher than this then connecting the instrument may damage the membrane.)
 * Turn RC Interface rocker on--the status light will be red at first but then should turn off. You will hear a beep about the time that it goes off as well. Once the red status light is off then you can proceed to the next step.
 
 **Identifying Peaks (or reestablishing connection with MIMS if you did a force shut down)--3 steps:**
@@ -113,7 +113,7 @@
 ***
 
 **Stopping Run and Turning Off**
-* Gently stopping run by toggling switch to “Shutdown” in LabView
+* Gently stop run by toggling switch to “Shutdown” in LabView
 * Hit “Standby” button on MIMS
 
 **If Leaving Off For An Extended Period of Time**
