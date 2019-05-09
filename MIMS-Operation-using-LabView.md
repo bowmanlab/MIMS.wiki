@@ -9,9 +9,11 @@
 **From standby mode (the Standby button in the series of vertical buttons on the MIMS will be lit up):**
 * Make sure splitter valve is pointing in the correction direction (either intaking from pump or from the other sample line). This valve is located below the membrane and behind the monitor of the computer.
 * Hit “Inlet Pre Vac” button (above “Standby” button).
+![](https://github.com/bowmanlab/MIMS/blob/master/MIMS_Pictures/InkedIMG_5980_InletPrevac.jpg)
 * The pressure may modulate a little but the “Inlet Pre Vac” button should turn off and the “Sample Mode” button (white) should light up--this means that the solenoid valve is open.
 * If the “Sample Mode” button does not light up then check the connection of the vacuum to the display--unplug and replug the gray USB cord hooked into the bottom of the corrugated box (3 inches by 3 inches by 1 inch) that says, among other things, Edward upside-down. This is near the silver cylindrical manifold. The cord runs under the metal housing and you have to reach behind and under that to unplug and replug it in.
 * When pressure indicator reads <9x10^-5 Torr, slowly open green, round, manual isolation valve near the membrane (rotate to the left until loose). The system may switch back to “Standby” mode. Just wait until the pressure stabilizes again and then hit “inlet Pre-Vac” again.
+![](https://github.com/bowmanlab/MIMS/blob/master/MIMS_Pictures/InkedIMG_5977.jpg)
 * Wait for the pressure to stabilize somewhere between 1x10^-6 and 4.99x10^-6 Torr. It may take several minutes. (If it is higher than this then connecting the instrument may damage the membrane.)
 * Turn RC Interface rocker on--the status light will be red at first but then should turn off. You will hear a beep about the time that it goes off as well. Once the red status light is off then you can proceed to the next step.
 
@@ -104,6 +106,7 @@
 * Make sure toggle switch is switched to "On"
 * If you need to change the peaks for H2O, N2, etc, then do so now.
 * Click on "Run" arrow in the upper left corner (RC lights will turn on and data will start to be recorded).
+![](https://github.com/bowmanlab/MIMS/blob/master/MIMS_Pictures/InkedIMG_5979.jpg)
 * Watch plots to make sure data is being recorded (it should be recorded in C:\Users\bowman-lab\Desktop\MIMS_Data).
 * When calibrating you can write a note in the comments section to denote, for example, when 100% or 0% saturation starts.
 * When finishing a run toggle the switch to "Off", do NOT force stop by pressing the Stop hexagon on the upper left-hand corner--comm port will get stuck open and you will have to go through Steps 1-3 to reestablish a connection and shut down the MIMs.
