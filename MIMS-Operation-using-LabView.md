@@ -7,7 +7,8 @@
 
 
 **From standby mode (the Standby button in the series of vertical buttons on the MIMS will be lit up):**
-* Make sure splitter valve is pointing in the correction direction (either intaking from pump or from the other sample line). This valve is located below the membrane and behind the monitor of the computer.
+* Make sure splitter valve is pointing in the correction direction (either intaking from pump or from the other sample line when calibrating or doing a membrane cleaning). This valve is located below the membrane and behind the monitor of the computer.
+![](https://github.com/bowmanlab/MIMS/blob/master/MIMS_Pictures/InkedIMG_5982.jpg)
 * Hit “Inlet Pre Vac” button (above “Standby” button).
 ![](https://github.com/bowmanlab/MIMS/blob/master/MIMS_Pictures/InkedIMG_5980_InletPrevac.jpg)
 * The pressure may modulate a little but the “Inlet Pre Vac” button should turn off and the “Sample Mode” button (white) should light up--this means that the solenoid valve is open.
