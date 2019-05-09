@@ -126,6 +126,10 @@
 ![](https://github.com/bowmanlab/MIMS/blob/master/MIMS_Pictures/InkedIMG_5977_2.jpg)
 * Turn RC rocker switch to “Off”
 
+**If Pump is being pulled**
+* You can unhook air-hose from air compressor
+* Follow cleaning protocol "Cleaning Membrane and Tubing" and see how to dismantle the pump to clean and reassemble "Pump Assembly"
+
 
 
 
