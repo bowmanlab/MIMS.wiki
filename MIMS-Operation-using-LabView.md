@@ -122,7 +122,7 @@
 ![](https://github.com/bowmanlab/MIMS/blob/master/MIMS_Pictures/InkedIMG_5980_Standby.jpg)
 
 **If Leaving Off For An Extended Period of Time**
-* Rotate green valve so it is shut (to the right)
+* Rotate green valve so it is shut (to the right) and...
 ![](https://github.com/bowmanlab/MIMS/blob/master/MIMS_Pictures/InkedIMG_5977_2.jpg)
 * Turn RC rocker switch to “Off”
 
