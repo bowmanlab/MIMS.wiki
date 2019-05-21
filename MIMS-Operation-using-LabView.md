@@ -125,9 +125,12 @@
 * Rotate green valve so it is shut (to the right) and...
 ![](https://github.com/bowmanlab/MIMS/blob/master/MIMS_Pictures/InkedIMG_5977_2.jpg)
 * Turn RC rocker switch to “Off”
+![](https://github.com/bowmanlab/MIMS/blob/master/MIMS_Pictures/Inkedimage1_LI_RC_Switch.jpg)
+
 
 **If Pump is being pulled**
 * You can unhook the air-hose from air compressor
+![](https://github.com/bowmanlab/MIMS/blob/master/MIMS_Pictures/Inkedimage3_LI_Airhose.jpg)
 * Follow cleaning protocol "Cleaning Membrane and Tubing" and see how to dismantle the pump to clean and reassemble "Pump Assembly"
 
 
