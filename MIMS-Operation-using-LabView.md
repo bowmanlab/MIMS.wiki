@@ -17,6 +17,8 @@
 ![](https://github.com/bowmanlab/MIMS/blob/master/MIMS_Pictures/InkedIMG_5977.jpg)
 * Wait for the pressure to stabilize somewhere between 1x10^-6 and 4.99x10^-6 Torr. It may take several minutes. (If it is higher than this then connecting the instrument may damage the membrane.)
 * Turn RC Interface rocker on--the status light will be red at first but then should turn off. You will hear a beep about the time that it goes off as well. Once the red status light is off then you can proceed to the next step.
+![](https://github.com/bowmanlab/MIMS/blob/master/MIMS_Pictures/Inkedimage1_LI_RC_On.jpg)
+
 
 **Identifying Peaks (or reestablishing connection with MIMS if you did a force shut down)--3 steps:**
 * **These steps should be done monthly or if you do a force stop of the LabView software that leaves the com port open--you will know this because the RC interface lights won’t turn off**
