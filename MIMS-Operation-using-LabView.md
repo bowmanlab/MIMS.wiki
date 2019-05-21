@@ -127,7 +127,7 @@
 * Turn RC rocker switch to “Off”
 
 **If Pump is being pulled**
-* You can unhook air-hose from air compressor
+* You can unhook the air-hose from air compressor
 * Follow cleaning protocol "Cleaning Membrane and Tubing" and see how to dismantle the pump to clean and reassemble "Pump Assembly"
 
 
