@@ -88,9 +88,9 @@
      * Mode = RGA
      * Detector = Faraday
      * Make sure Start scanning is NOT selected
-     * Start mass = 20 (make this less if you are trying to get H2O (~18))
+     * Start mass = 15 
      * Stop mass = 50 (you are trying to get N2 (~28), O2 (~32), and Ar (~40))
-     * Samples per amu = pick something that has pretty high resolution but goes fairly fast (~50 amu)
+     * Samples per amu = pick something that has pretty high resolution but goes fairly fast (~4 or 5 amu is usually good, but you can go higher)
      * Click OK
 * Windows will pop up -- one with the scans and one with the loop that the program is running
 * Click on the Green button at the top of the screen to initiate scanning
