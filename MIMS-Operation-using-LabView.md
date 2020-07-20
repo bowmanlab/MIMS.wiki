@@ -105,7 +105,8 @@
 ***
 
 **Click RunMIMSLibrary (this will open LabView):**
-* Click on “MIMS-2019_Bowman_O2_Ar_Current.vi”
+* Click on “MIMS-2019_Bowman_O2_Ar_DMS_Temp_Current.vi”
+* (Note: DMS is has been taken out)
 * Make sure toggle switch is switched to "On"
 * If you need to change the peaks for H2O, N2, etc, then do so now. (Do not change for VOCs.)
 * Click on "Run" arrow in the upper left corner (RC lights will turn on and data will start to be recorded).
